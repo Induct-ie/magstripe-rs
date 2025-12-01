@@ -20,7 +20,7 @@ jobs:
     name: Check MSRV (1.74.0)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v6
       
       - name: Install Rust 1.74.0
         uses: dtolnay/rust-toolchain@master
